@@ -1,22 +1,27 @@
-
 <?php
 
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\UserControllers;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+Route::get('/user', [UserControllers::class, 'index']);
 
-Route::get('/home', function () {
-    return view('home');
-});
+Route::get('/add-user', [UserControllers::class, 'addUser']);
 
-Route::get('/about', function () {
-    return view('about');
-});
-Route::get('/Team/{Name}', function ($Name) {
-    return $Name;
-});
-Route::get('/contact', function () {
-    return "<h1>Contact us practice page</h1>";
-});
+
+// Route::get('/', function () {
+//     return view('welcome');
+// });
+
+// Route::get('/home', function () {
+//     return view('home');
+// });
+
+// Route::get('/about', function () {
+//     return view('about');
+// });
+// Route::get('/Team/{Name}', function ($Name) {
+//     return $Name;
+// });
+// Route::get('/contact', function () {
+//     return "<h1>Contact us practice page</h1>";
+// });
