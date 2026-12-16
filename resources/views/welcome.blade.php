@@ -8,5 +8,7 @@
 <body>
    
   <h1>Welcome to laravel</h1>
+  <a href="/contact">Contact us</a>
+  <a href="/about">about us</a>
 </body>
 </html>
