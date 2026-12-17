@@ -7,8 +7,13 @@ Route::get('/user', [UserControllers::class, 'index']);
 
 Route::get('/add-user', [UserControllers::class, 'addUser']);
 
+
 Route::get('/login', function () {
-    return "<h1>Login Page</h1>";
+    return view('login');
+});
+
+Route::get('/signup', function () {
+    return view('signup');
 });
 
 // Route::get('/', function () {
