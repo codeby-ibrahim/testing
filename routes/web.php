@@ -3,18 +3,30 @@
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\UserControllers;
 
+use App\Http\Controllers\AuthControllers;
+
 Route::get('/user', [UserControllers::class, 'index']);
 
 Route::get('/add-user', [UserControllers::class, 'addUser']);
 
+Route::get('/login', [AuthControllers::class, 'login']);
 
-Route::get('/login', function () {
-    return view('login');
-});
 
-Route::get('/signup', function () {
-    return view('signup');
-});
+
+
+
+
+
+
+
+
+// Route::get('/login', function () {
+//     return view('login');
+// });
+
+// Route::get('/signup', function () {
+//     return view('signup');
+// });
 
 // Route::get('/', function () {
 //     return view('welcome');
