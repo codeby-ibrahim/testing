@@ -28,9 +28,9 @@ Route::get('/', function () {
 //      return view('blade');
 //  });
 
-// Route::get('/home', function () {
-//     return view('home');
-// });
+Route::get('/', function () {
+     return view('home');
+});
 
 // Route::get('/about', function () {
 //     return view('about');
