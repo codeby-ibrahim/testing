@@ -12,15 +12,11 @@ Route::get('/add-user', [UserControllers::class, 'addUser']);
 Route::get('/login', [AuthControllers::class, 'login']);
 
 
+Route::get('/', function () {
+    return view('blade');
+});
 
-
-
-
-
-
-
-
-// Route::get('/login', function () {
+//? Route::get('/login', function () {
 //     return view('login');
 // });
 
@@ -28,9 +24,9 @@ Route::get('/login', [AuthControllers::class, 'login']);
 //     return view('signup');
 // });
 
-// Route::get('/', function () {
-//     return view('welcome');
-// });
+//  Route::get('/blade', function () {
+//      return view('blade');
+//  });
 
 // Route::get('/home', function () {
 //     return view('home');
